@@ -2,8 +2,8 @@
 
 Downloads for **Dragon Front**, a fast near-future shooter (bots, campaign, Dynasty Defense).
 
-- **Play in the browser:** https://dragon-front.vercel.app/
-- **Downloads page (with checksums):** https://dragon-front.vercel.app/downloads/
+- **Play in the browser:** https://dragon-front-delta-one.vercel.app/
+- **Downloads page (with checksums):** https://dragon-front-delta-one.vercel.app/downloads/
 
 This repository holds **only the release binaries and this README**. The game's source code is not here.
 
@@ -21,4 +21,4 @@ See [Releases](../../releases). Each release lists a SHA-256 for every file in `
 
 Online multiplayer is not available yet ("coming soon"). Vs-bots, the campaign and the offline modes work.
 
-Credits and third-party licences: https://dragon-front.vercel.app/credits/
+Credits and third-party licences: https://dragon-front-delta-one.vercel.app/credits/
