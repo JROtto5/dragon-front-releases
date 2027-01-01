@@ -2,14 +2,19 @@
 
 Downloads for **Dragon Front**, a fast near-future shooter (bots, campaign, Dynasty Defense).
 
-[![Dragon Front main menu: quick play, campaign, objective, small squad and co-op modes, daily goals and the operator](screenshots/main-menu.png)](https://dragon-front-delta-one.vercel.app/)
+[![Dragon Front in a Team Deathmatch match on Forbidden Court: first-person rifle view down a red palace corridor, a friendly teammate ahead, minimap, score and timer, Dragon Rush meter and ammo counter](screenshots/in-match.png)](https://dragon-front-delta-one.vercel.app/)
 
-<sub>The v0.3.0 main menu, captured from the browser build.</sub>
+<sub>A Team Deathmatch vs bots on Forbidden Court, captured from the v0.3.0 browser build.</sub>
 
 - **Play in the browser:** https://dragon-front-delta-one.vercel.app/
 - **Downloads page (with checksums):** https://dragon-front-delta-one.vercel.app/downloads/
 
 This repository holds **only the release binaries, this README and screenshots**. The game's source code is not here.
+
+## Screenshots
+[![Dragon Front main menu: quick play, campaign, objective, small squad and co-op modes, daily goals and the operator](screenshots/main-menu.png)](https://dragon-front-delta-one.vercel.app/)
+
+<sub>The v0.3.0 main menu.</sub>
 
 ## Builds
 See [Releases](../../releases). Each release lists a SHA-256 for every file in `SHA256SUMS.txt`.
